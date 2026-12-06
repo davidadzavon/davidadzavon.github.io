@@ -62,10 +62,19 @@ latest_posts:
   .profile .more-info p { margin-bottom: 0.4rem; }
 
   /* Icônes sociales en couleur */
-  .contact-icons .fa-linkedin { color: #0A66C2 !important; }
+  /* .contact-icons .fa-linkedin { color: #0A66C2 !important; }
   .contact-icons .fa-envelope { color: #EA4335 !important; }
   .contact-icons .ai-google-scholar,
-  .contact-icons .fa-google-scholar { color: #4285F4 !important; }
+  .contact-icons .fa-google-scholar { color: #4285F4 !important; } */
+  html body .social .contact-icons a i.fa-envelope,
+  html body .social .contact-icons a i.fa-envelope::before        { color: #EA4335 !important; }
+  html body .social .contact-icons a i.fa-linkedin,
+  html body .social .contact-icons a i.fa-linkedin::before        { color: #0A66C2 !important; }
+  html body .social .contact-icons a i.ai-google-scholar,
+  html body .social .contact-icons a i.ai-google-scholar::before  { color: #6798e6 !important; }
+  html body .social .contact-icons a i.ai-orcid,
+  html body .social .contact-icons a i.ai-orcid::before           { color: #A6CE39 !important; }
+
 
   /* Nom en gras en haut de la page */
   .post-title,

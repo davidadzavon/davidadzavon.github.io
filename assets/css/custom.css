@@ -68,9 +68,9 @@ article p a:hover, article li a:hover, .news a:hover { text-decoration: underlin
 /* Icônes sociales en couleur */
 .social .contact-icons { font-size: 2.2rem !important; }
 .social .contact-icons a { margin: 0 0.5rem; }
-.social .fa-linkedin { color: #0A66C2 !important; }
-.social .fa-envelope { color: #555 !important; }
-.social .ai-google-scholar { color: #4f5ad9 !important; }
+/* .social .fa-linkedin { color: #0A66C2 !important; } */
+/* .social .fa-envelope { color: #555 !important; } */
+/* .social .ai-google-scholar { color: #4f5ad9 !important; } */
 
 
 /* Vignette de couverture sous le badge de la revue */
@@ -89,7 +89,18 @@ article p a:hover, article li a:hover, .news a:hover { text-decoration: underlin
 }
 
 
-  /* Mode intermédiaire quand le bouton est sur ◐ */
+/* Icônes sociales dans les couleurs officielles */
+.social .contact-icons a i { transition: opacity 0.2s; }
+.social .contact-icons a:hover i { opacity: 0.75; }
+
+.social .contact-icons .fa-envelope        { color: #EA4335 !important; } /* Gmail (rouge) */
+.social .contact-icons .fa-linkedin        { color: #0A66C2 !important; } /* LinkedIn (bleu) */
+.social .contact-icons .ai-google-scholar  { color: #4285F4 !important; } /* Google Scholar (bleu Google) */
+.social .contact-icons .ai-orcid           { color: #A6CE39 !important; } /* ORCID (vert) */
+
+
+
+  /* Mode intermédiaire quand le bouton est sur ◐
   html[data-theme-setting="system"] {
     --global-bg-color: #d9dce1 !important;
     --global-card-bg-color: #e3e5e9 !important;
@@ -105,3 +116,5 @@ article p a:hover, article li a:hover, .news a:hover { text-decoration: underlin
     background-color: #d9dce1 !important;
     color: #2b2f36 !important;
   }
+
+ */
