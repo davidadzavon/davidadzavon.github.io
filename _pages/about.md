@@ -198,3 +198,23 @@ This website provides an overview of my doctoral research, publications, ongoing
 ]
 </script>
 
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var labels = {
+      'fa-envelope': 'Email',
+      'fa-linkedin': 'LinkedIn',
+      'ai-google-scholar': 'Google Scholar',
+      'ai-orcid': 'ORCID'
+    };
+    document.querySelectorAll('.social .contact-icons a').forEach(function (a) {
+      var icon = a.querySelector('i');
+      if (!icon) return;
+      Object.keys(labels).forEach(function (cls) {
+        if (icon.classList.contains(cls)) {
+          a.setAttribute('title', labels[cls]);
+          a.setAttribute('aria-label', labels[cls]);
+        }
+      });
+    });
+  });
+</script>

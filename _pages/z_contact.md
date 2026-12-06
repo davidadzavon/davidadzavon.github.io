@@ -9,10 +9,12 @@ nav_order: 8
 
 <!-- # Get in touch -->
 
-Have a question, a research idea, or a collaboration proposal?
-I would be happy to hear from you.
+I welcome conversations about research and collaboration. Have a question, a research idea, or a collaboration in mind? Feel free to reach out by <strong style="color:#d62828;">filling in the form below</strong> — <strong style="color:#d62828;">I will receive your message directly</strong>.
 
-## Send me a message
+
+I would be happy to hear from you. <a href="mailto:koffi.adzavon@umontpellier.fr" title="Email" style="text-decoration:none;">📩</a>
+
+## Fill in the form and send your message
 
 <form action="https://formspree.io/f/mbgdqwpn"
       method="POST">
@@ -47,7 +49,7 @@ I would be happy to hear from you.
 
 ---
 
-## Stay updated
+## Stay updated  - Subscribe to my blog
 
 Subscribe to receive occasional updates about my research,
 publications, blog posts, and academic activities.
