@@ -87,3 +87,21 @@ article p a:hover, article li a:hover, .news a:hover { text-decoration: underlin
   border-radius: 4px;
   box-shadow: 0 1px 4px rgba(0,0,0,0.15);
 }
+
+
+  /* Mode intermédiaire quand le bouton est sur ◐ */
+  html[data-theme-setting="system"] {
+    --global-bg-color: #d9dce1 !important;
+    --global-card-bg-color: #e3e5e9 !important;
+    --global-footer-bg-color: #c9ccd2 !important;
+    --global-text-color: #2b2f36 !important;
+    --global-text-color-light: #4a505a !important;
+    --global-divider-color: #b8bcc4 !important;
+    --global-code-bg-color: #cfd3d9 !important;
+  }
+  html[data-theme-setting="system"] body,
+  html[data-theme-setting="system"] .navbar,
+  html[data-theme-setting="system"] footer {
+    background-color: #d9dce1 !important;
+    color: #2b2f36 !important;
+  }

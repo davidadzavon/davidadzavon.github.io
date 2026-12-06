@@ -166,6 +166,7 @@ This website provides an overview of my doctoral research, publications, ongoing
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Koffi Adzavon",
+    "alternateName": ["Koffi D. D. Adzavon", "Koffi Doh David Adzavon"],
     "url": "https://davidadzavon.github.io/"
   },
   {
@@ -180,8 +181,9 @@ This website provides an overview of my doctoral research, publications, ongoing
       "name": "University of Montpellier – CEE-M"
     },
     "sameAs": [
-      "https://www.linkedin.com/in/TON-PROFIL",
-      "https://scholar.google.com/citations?user=TON-ID"
+      "https://www.linkedin.com/in/koffi-doh-david-adzavon-821a9723b",
+      "https://scholar.google.com/citations?user=b7Yu35AAAAAJ",
+      "https://orcid.org/0009-0001-0561-6651"
     ]
   }
 ]
