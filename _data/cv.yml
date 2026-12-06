@@ -107,7 +107,7 @@ cv:
         end_date: Jul 2023
         # awarder: Royal Swedish Academy of Sciences
         # url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: This scholarship enabled me to continue my master's studies in Informatics for Climate Change in Burkina Faso.
+        summary: The award provided financial support for my Master's studies in Informatics for Climate Change in Burkina Faso.
 
       - title: Recipient of the France Excellence Scholarship (BGF) – Embassy of France in Togo
         # authors:
@@ -115,7 +115,7 @@ cv:
         start_date: Sept 2023
         end_date: Jul 2024
         # awarder: German Physical Society
-        summary: This scholarship enabled me to pursue a one-year master's degree at Université Paris-Saclay (AgroParisTech - Palaiseau) in France.
+        summary: The scholarship supported my Master's studies at Université Paris-Saclay (AgroParisTech – Palaiseau), France.
 
       - title: Recipient of the - grant from the French ministry of national education, higher education and research
         # authors:
@@ -123,7 +123,7 @@ cv:
         start_date: Oct 2024
         end_date: Sept 2027
         # awarder: German Physical Society
-        summary: This scholarship enabled me to pursue my current PhD degree at Université de Montpellier in France.
+        summary: The grant supported my doctoral studies at the Université de Montpellier, France.
 
 
     # Publications:
