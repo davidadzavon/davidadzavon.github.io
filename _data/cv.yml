@@ -54,71 +54,50 @@ cv:
         end_date: Sept 2020
 
 
-    Experience:
-      - company: Bureau d'Economie Théorique et Appliquée (BETA)
-        position: Research Assistant
-        location: Nancy, France
-        start_date: Mar 2024
-        end_date: Sept 2024
-        # summary: Conducted research in theoretical economics and environmental policy.
-        highlights:
-        - Designed and implemented a Discrete Choice Experiment (DCE) to analyze non-market preferences.
-        - Conducted survey design and data collection, including questionnaire development and sampling strategy.
-        - Performed data wrangling and cleaning using statistical software.
-        - Applied econometric methods to estimate preferences and willingness-to-pay.
-
-      - company: Climate Analytics Togo
-        position: Volunteer
-        location: Lomé, Togo
-        start_date: Jul 2023
-        end_date: Sept 2023
-        highlights:
-          - Contributed to the development of Togo’s long-term low-emission development strategies (LEDS).
-
-
-      - company: Competence Center of West African Science Service Centre on Climate Change and Adapted Land Use (WASCAL)
-        position: Research Assistant
-        location: Ouagadougou, B. Faso
-        start_date: Jan 2023
-        end_date: Jul 2023
-        highlights:
-          - Collected and analyzed secondary data on climate, conflict, and socio-economic indicators in Burkina Faso.
-          - Conducted spatial analysis using GIS to map drought and conflict hotspots.
-          - Applied econometric methods to study the relationship between climate shocks and conflict dynamics.
-          - Contributed to data cleaning, harmonization, and preparation for further empirical research.
-
-
-      - company: University of Montpellier (UM) / Institut Agro Montpellier (IAM)
-        position: Teaching Assistant
-        location: Montpellier, France
-        start_date: Jan 2026
-        end_date: Apr 2026
-        highlights:
-          - Undergraduate L1, 64 hours mathematics for economist (UM)
-          - Undergraduate L1, 8 hours of exams supervision (UM)
-          - Msc students (IAM), 10 hours Microeconomics
-
-    # Volunteer:
-    #   - company: People's Climate March
-    #     position: Lead Organizer
-    #     location: Zurich, Switzerland
-    #     start_date: 2014-04-01
-    #     end_date: 2015-07-01
-    #     summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+    # Experience:
+    #   - company: Bureau d'Economie Théorique et Appliquée (BETA)
+    #     position: Research Assistant
+    #     location: Nancy, France
+    #     start_date: Mar 2024
+    #     end_date: Sept 2024
+    #     # summary: Conducted research in theoretical economics and environmental policy.
     #     highlights:
-    #       - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-    #       - "Men of the year 2014 by Time magazine"
+    #     - Designed and implemented a Discrete Choice Experiment (DCE) to analyze non-market preferences.
+    #     - Conducted survey design and data collection, including questionnaire development and sampling strategy.
+    #     - Performed data wrangling and cleaning using statistical software.
+    #     - Applied econometric methods to estimate preferences and willingness-to-pay.
 
-    # Volunteer:
-    #   - company: People's Climate March
-    #     position: Lead Organizer
-    #     location: Zurich, Switzerland
-    #     start_date: 2014-04-01
-    #     end_date: 2015-07-01
-    #     summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+    #   - company: Climate Analytics Togo
+    #     position: Volunteer
+    #     location: Lomé, Togo
+    #     start_date: Jul 2023
+    #     end_date: Sept 2023
     #     highlights:
-    #       - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-    #       - "Men of the year 2014 by Time magazine"
+    #       - Contributed to the development of Togo’s long-term low-emission development strategies (LEDS).
+
+
+    #   - company: Competence Center of West African Science Service Centre on Climate Change and Adapted Land Use (WASCAL)
+    #     position: Research Assistant
+    #     location: Ouagadougou, B. Faso
+    #     start_date: Jan 2023
+    #     end_date: Jul 2023
+    #     highlights:
+    #       - Collected and analyzed secondary data on climate, conflict, and socio-economic indicators in Burkina Faso.
+    #       - Conducted spatial analysis using GIS to map drought and conflict hotspots.
+    #       - Applied econometric methods to study the relationship between climate shocks and conflict dynamics.
+    #       - Contributed to data cleaning, harmonization, and preparation for further empirical research.
+
+
+    #   - company: University of Montpellier (UM) / Institut Agro Montpellier (IAM)
+    #     position: Teaching Assistant
+    #     location: Montpellier, France
+    #     start_date: Jan 2026
+    #     end_date: Apr 2026
+    #     highlights:
+    #       - Undergraduate L1, 64 hours mathematics for economist (UM)
+    #       - Undergraduate L1, 8 hours of exams supervision (UM)
+    #       - Msc students (IAM), 10 hours Microeconomics
+
 
     Awards:
       - title: West African Science Service Centre on Climate Change and Adapted Land Use (WASCAL)
@@ -147,14 +126,14 @@ cv:
         summary: This scholarship enabled me to pursue my current PhD degree at Université de Montpellier in France.
 
 
-    Publications:
-      - title: Assessing the impact of climate extreme events and conflicts on internal displacement in Burkina Faso
-        authors:
-          - Adzavon Koffi Doh David, Sanfo Safiétou, Wonyra Kwami Ossadzifo, and Fürst Christine
-        publisher: Elsevier
-        releaseDate: 2025
-        url: https://doi.org/10.1016/j.ijdrr.2025.105470
-        summary: This study investigates the dynamic relationship between climate extreme events, conflicts, and internal displacement in Burkina Faso. Using monthly data on floods, storms, droughts, violent and non-violent conflicts, and demonstrations from 2018 to 2022, the analysis shows that, unlike storms, floods have affected all regions, while droughts are a recurring phenomenon nationwide. Demonstrations are less frequent, whereas violent and non-violent conflicts are more common in the Sahel and Eastern regions and spread to other areas. Applying a dynamic modeling approach, we identify both short and long run relationships. The results reveal that violent events, droughts and storms are associated with increased internal displacement, whether in the short or long run. We observe that demonstrations initially lead to displacement, but over time, the situation stabilizes. Overall, the results highlight the need for effective conflict management policies and climate measures to mitigate the effects of extreme events in Burkina Faso.
+    # Publications:
+    #   - title: Assessing the impact of climate extreme events and conflicts on internal displacement in Burkina Faso
+    #     authors:
+    #       - Adzavon Koffi Doh David, Sanfo Safiétou, Wonyra Kwami Ossadzifo, and Fürst Christine
+    #     publisher: Elsevier
+    #     releaseDate: 2025
+    #     url: https://doi.org/10.1016/j.ijdrr.2025.105470
+    #     summary: This study investigates the dynamic relationship between climate extreme events, conflicts, and internal displacement in Burkina Faso. Using monthly data on floods, storms, droughts, violent and non-violent conflicts, and demonstrations from 2018 to 2022, the analysis shows that, unlike storms, floods have affected all regions, while droughts are a recurring phenomenon nationwide. Demonstrations are less frequent, whereas violent and non-violent conflicts are more common in the Sahel and Eastern regions and spread to other areas. Applying a dynamic modeling approach, we identify both short and long run relationships. The results reveal that violent events, droughts and storms are associated with increased internal displacement, whether in the short or long run. We observe that demonstrations initially lead to displacement, but over time, the situation stabilizes. Overall, the results highlight the need for effective conflict management policies and climate measures to mitigate the effects of extreme events in Burkina Faso.
 
     
     
@@ -188,11 +167,11 @@ cv:
       #   url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
       #   summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
 
-    Skills:
-      - name: Economics, Econometrics, GIS, Climate change, Remote Sensing, Machine learning, Deep learning
-        # level: Master
-        # icon: fa-solid fa-hashtag
-        keywords: "R, Python, Stata, High Performance Computing (HPC), SQL, HTML/CSS, JavaScript, GitHub, Survey (LimeSurvey, ODK, Kobo) among others"
+    # Skills:
+    #   - name: Economics, Econometrics, GIS, Climate change, Remote Sensing, Machine learning, Deep learning
+    #     # level: Master
+    #     # icon: fa-solid fa-hashtag
+    #     keywords: "R, Python, Stata, High Performance Computing (HPC), SQL, HTML/CSS, JavaScript, GitHub, Survey (LimeSurvey, ODK, Kobo) among others"
 
     Languages:
       - name: French
